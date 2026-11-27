@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/pelican-cabinets-and-remodeling-kitchen-remodeling/sitemap.xml
